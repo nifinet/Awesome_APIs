@@ -78,9 +78,11 @@ English | [中文](README-zh.md)
 + [Envoy](https://developers.envoy.com/) - Access to Envoy's API.
 + [JotForm](http://api.jotform.com/docs/) - The JotForm API makes it possible to connect to your form data without using the JotForm web site.
 + [MailChimp](https://developer.mailchimp.com/) - Access to MailChimp's API.
++ [Overloop](https://github.com/sortlist/overloop-cli) - AI-powered outbound engine. Source 450M+ contacts, launch email and LinkedIn campaigns, manage conversations. JSON output, agent-native.
 + [Pruvan](https://pruvan.com/resources/pruvan-api/) - Access to Pruvan's API.
 + [Quip](https://quip.com/api/) - The Quip REST API enables you to automate processes and integrate Quip with other products you or your company uses.
 + [Salesforce](https://developer.salesforce.com/page/Salesforce_APIs) - Access to Salesforce's API.
++ [Signals CLI](https://github.com/sortlist/signals-cli) - Intent signal monitoring. Track LinkedIn engagers, keyword posters, job changers, and funding events. JSON output for agent pipelines.
 + [Square](https://connect.squareup.com/) - Square offers easy credit card processing and complete solutions for every type of business.
 + [Wolfram Data Drop](https://www.wolfram.com/datadrop/quick-reference/web-api/) - Access to Wolfram Data Drop's RESTful API.
 
